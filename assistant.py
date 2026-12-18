@@ -62,7 +62,7 @@ def ask(question, asker, k=3, index=None):
     # Blank 1. Search the index by meaning for k passages (Monday, exercise 2).
     # Call search with three things: the question, the index, and k written by name: k=k.
     # (The place after the index is for Part 4's access filter, which you add to this same call.)
-    passages = search(question, index, k=k)  # yours
+    passages = search(question, index, filters={"access_label": asker["labels"]}, k=k)  # yours
 
     # Blank 2. One line of text for each passage, nearest first: its document, its section, then its text
     # (Monday, exercise 3: the grounded prompt). One line looks like:
