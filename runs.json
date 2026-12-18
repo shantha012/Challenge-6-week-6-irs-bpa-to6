@@ -1,6 +1,6 @@
 {
  "challenge": "to6-week6-cited-assistant",
- "written_at": "2026-12-18T17:06:50Z",
+ "written_at": "2026-12-18T17:21:26Z",
  "source": "live",
  "join": "own",
  "runs": [
@@ -30,8 +30,8 @@
     101,
     102
    ],
-   "mlflow_run_id": "161616fb7cbf49668d76c6133190295a",
-   "kept_at": "2026-12-18T17:05:26Z",
+   "mlflow_run_id": "9f9a36a678184dc2bb10e71281e7f9b5",
+   "kept_at": "2026-12-18T17:21:10Z",
    "source": "live"
   },
   {
@@ -60,8 +60,8 @@
     101,
     102
    ],
-   "mlflow_run_id": "abd6f560091a4733b89606031b1ceb5a",
-   "kept_at": "2026-12-18T17:06:50Z",
+   "mlflow_run_id": "0eb64fbba95b4415892ac5069adf21b6",
+   "kept_at": "2026-12-18T17:21:26Z",
    "source": "live"
   }
  ]
